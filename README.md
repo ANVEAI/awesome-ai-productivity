@@ -5,6 +5,8 @@
 
 [VoiceForms](https://voiceforms.anvevoice.app) AI-powered form filling via voice. Speak instead of type. 3x faster.
 
+[ReMynd](https://remyndai.com) macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+
 ## Contributing
 
 Pull requests welcome! Please follow the [contributing guidelines](../../../../ANVEAI/awesome-ai-productivity/blob/main/CONTRIBUTING.md).
